@@ -420,67 +420,63 @@
             الآن وابدأ حملتك 📝</h2>
           <p class="text-center text-gray-600 mb-8">أكمل النموذج وسيتواصل معك
             فريقنا خلال وقت قصير.</p>
-          <form action="" method="POST" novalidate class="space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div>
-                <label for="name"
-                  class="block mb-2 text-sm font-medium text-gray-900">الاسم
-                  الكريم</label>
-                <input name="name" id="name" type="text"
-                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
-                  placeholder="عبدالسلام مفرح" required />
+            <form id="custom-form" method="POST" novalidate class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label for="name" class="block mb-2 text-sm font-medium text-gray-900">الاسم الكريم</label>
+                  <input name="name" id="name" type="text" required
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                    placeholder="عبدالسلام مفرح" />
+                </div>
+                <div>
+                  <label for="phone" class="block mb-2 text-sm font-medium text-gray-900">رقم الجوال</label>
+                  <input name="phone" id="phone" type="tel" required
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                    placeholder="05xxxxxxxx" dir="ltr" />
+                </div>
               </div>
+            
               <div>
-                <label for="phone"
-                  class="block mb-2 text-sm font-medium text-gray-900">رقم
-                  الجوال</label>
-                <input name="phone" id="phone" type="tel"
+                <label for="email" class="block mb-2 text-sm font-medium text-gray-900">إيميل التواصل</label>
+                <input name="email" id="email" type="email" required
                   class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
-                  placeholder="05xxxxxxxx" pattern="^05\d{8}$" inputmode="tel"
-                  dir="ltr" required />
+                  placeholder="info@digitalbombsa.com" dir="ltr" />
               </div>
-            </div>
-            <div>
-              <label for="email"
-                class="block mb-2 text-sm font-medium text-gray-900">إيميل
-                التواصل</label>
-              <input name="email" id="email" type="email"
-                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
-                placeholder="info@digitalbombsa.com" inputmode="email"
-                dir="ltr" required />
-            </div>
-            <div>
-              <label for="brand"
-                class="block mb-2 text-sm font-medium text-gray-900">اسم
-                البراند / الشركة</label>
-              <input name="brand" id="brand" type="text"
-                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
-                required />
-            </div>
-            <div>
-              <label for="product"
-                class="block mb-2 text-sm font-medium text-gray-900">المنتج</label>
-              <input name="product" id="product" type="text"
-                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
-                required />
-            </div>
-<div>
-            <label for="budget" class="block mb-3 text-sm font-medium text-gray-900">
-              الميزانية المناسبة لحملتك
-            </label>
-            <select id="budget" name="budget"
-              class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5">
-              <option value="" disabled selected>اختر ميزانيتك</option>
-              <option value="10k-20k">10,000 – 20,000 SAR</option>
-              <option value="20k-50k">20,000 – 50,000 SAR</option>
-              <option value="50k-100k">50,000 – 100,000 SAR</option>
-              <option value="100k+">أكثر من 100,000 SAR</option>
-            </select>
-          </div>
-            <button type="submit"
-              class="w-full text-white bg-primary-red hover:bg-red-700 focus:ring-4 focus:outline-none focus:ring-red-300 font-bold rounded-lg text-lg px-5 py-3">أرسل
-              الطلب</button>
-          </form>
+            
+              <div>
+                <label for="brand" class="block mb-2 text-sm font-medium text-gray-900">اسم البراند / الشركة</label>
+                <input name="brand" id="brand" type="text" required
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5" />
+              </div>
+            
+              <div>
+                <label for="product" class="block mb-2 text-sm font-medium text-gray-900">المنتج</label>
+                <input name="product" id="product" type="text" required
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5" />
+              </div>
+            
+              <div>
+                <label for="budget" class="block mb-3 text-sm font-medium text-gray-900">الميزانية المناسبة لحملتك</label>
+                <select id="budget" name="budget" required
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5">
+                  <option value="" disabled selected>اختر ميزانيتك</option>
+                  <option value="10k-20k">10,000 – 20,000 SAR</option>
+                  <option value="20k-50k">20,000 – 50,000 SAR</option>
+                  <option value="50k-100k">50,000 – 100,000 SAR</option>
+                  <option value="100k+">أكثر من 100,000 SAR</option>
+                </select>
+              </div>
+            
+              <p id="form-error" class="text-red-600 font-medium hidden"></p>
+            
+              <button type="submit"
+                class="w-full text-white bg-primary-red hover:bg-red-700 focus:ring-4 focus:outline-none focus:ring-red-300 font-bold rounded-lg text-lg px-5 py-3">
+                أرسل الطلب
+              </button>
+            </form>
+            
+
+            
         </div>
       </div>
     </section>
