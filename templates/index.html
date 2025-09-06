@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+      content="Digital Bomb | وكالة تسويق مؤثرين: نبني حملات مؤثرة مع الميد والمايكرو لنتائج حقيقية." />
+    <title>Digital Bomb | ديجيتال بومب</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+    tailwind.config = {
+      theme: {
+      extend: {
+          colors: {
+            primary: { dark: '#001639', red: '#d6002e' },
+            secondary: { blue: '#002d72' }
+          },
+          fontFamily: { cairo: ['Cairo','ui-sans-serif','system-ui'] }
+        }
+      }
+    }
+  </script>
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.8.1/flowbite.min.css"
+      rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+      rel="stylesheet" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+  </head>
+  <body class="bg-gray-100 text-gray-800">
+<header>
+  <nav class="bg-primary-dark sticky top-0 z-50 shadow-lg">
+  <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
+    
+    <a href="#" class="flex items-center gap-3">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Digital Bomb Logo" class="h-10 w-auto">
+    </a>
+
+    <button data-collapse-toggle="navbar-default" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-300 rounded-lg md:hidden hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/30"
+      aria-controls="navbar-default" aria-expanded="false">
+      <span class="sr-only">فتح القائمة</span>
+      <svg class="w-6 h-6 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15" />
+      </svg>
+    </button>
+
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul
+        class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-white/10 rounded-lg bg-primary-dark md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-primary-dark">
+        <li>
+          <a href="#about"
+            class="block py-2 px-3 text-white hover:text-primary-red md:p-0">من نحن</a>
+        </li>
+        <li>
+          <a href="#how"
+            class="block py-2 px-3 text-white hover:text-primary-red md:p-0">كيف نشتغل</a>
+        </li>
+        <li>
+          <a href="#works"
+            class="block py-2 px-3 text-white hover:text-primary-red md:p-0">أعمالنا</a>
+        </li>
+        <li>
+          <a href="#form"
+            class="block py-2 px-3 text-white hover:text-primary-red md:p-0">ابدأ حملتك</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+    <section id="hero"
+      class="relative bg-primary-dark text-white overflow-hidden">
+      <div
+        class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_20%_20%,#fff,transparent_25%),radial-gradient(circle_at_80%_30%,#fff,transparent_25%)]"></div>
+      <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28 relative">
+        <div class="max-w-3xl">
+          <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight">دفعت
+            كثير على إعلانات المشاهير وما شفت نتائج؟</h1>
+          <p class="mt-4 text-lg lg:text-xl text-gray-300">حلّك مع الميد
+            والمايكرو — نختار المؤثرين الصح، نكتب الرسالة، وننفّذ بخطة مدروسة
+            تعطي أثر حقيقي.</p>
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#form"
+              class="inline-block bg-primary-red hover:bg-red-700 transition text-white font-bold py-3 px-8 rounded-xl">ابدأ
+              حملتك الآن</a>
+            <a href="#portfolio"
+              class="inline-flex items-center gap-2 text-white/90 hover:text-white"><i
+                class='bx bx-play-circle text-2xl'></i> شوف أعمالنا</a>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="bg-secondary-blue text-white">
+  <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div>
+      <div class="counter text-4xl lg:text-5xl font-extrabold" data-target="4">0</div>
+      <div class="text-gray-200">سنوات خبرة</div>
+    </div>
+    <div>
+      <div class="counter text-4xl lg:text-5xl font-extrabold" data-target="300">0</div>
+      <div class="text-gray-200">حملة ناجحة</div>
+    </div>
+    <div>
+      <div class="counter text-4xl lg:text-5xl font-extrabold" data-target="2000">0</div>
+      <div class="text-gray-200">مؤثر</div>
+    </div>
+    <div>
+      <div class="counter text-4xl lg:text-5xl font-extrabold" data-target="150000000">0</div>
+      <div class="text-gray-200">مشاهدة</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+    <section id="portfolio" class="bg-primary-dark py-16 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12 px-2 sm:px-0">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+            مشاريعنا المميزة
+          </h2>
+          <p class="mt-3 text-gray-600 font-semibold max-w-xl mx-auto">
+            حملات مؤثرة تحولت إلى فيديوهات أصبحت حديث&nbsp;الناس
+          </p>
+        </div>
+
+        <div class="swiper portfolio-slider">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+              onclick="openVideoModal('{{ url_for('static', filename='videos/1.mov') }}')"                  role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 1"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/1.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/1.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/2.mov') }}')"                  role="button"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 2"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/2.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/2.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+              onclick="openVideoModal('{{ url_for('static', filename='videos/3.mov') }}')"                  role="button"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 3"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/3.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/3.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/4.mp4') }}')"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 4"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/4.mp4') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/4.mp4') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/5.mov') }}')"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 5"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/5.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/3.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/6.mp4') }}')"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 6"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/6.mp4') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/6.mp4') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/7.mov') }}')"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 7"
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/7.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/3.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide px-2">
+              <div
+                class="video-card"
+                onclick="openVideoModal('{{ url_for('static', filename='videos/8.mov') }}')"
+                role="button"
+                tabindex="0"
+                aria-label="تشغيل فيديو مشروع 8"
+                
+                onkeydown="if(event.key==='Enter'){openVideoModal('{{ url_for('static', filename='videos/8.mov') }}')}"
+              >
+                <video muted preload="metadata" playsinline>
+                  <source src="{{ url_for('static', filename='videos/8.mov') }}" type="video/mp4" />
+                  متصفحك لا يدعم عرض الفيديو.
+                </video>
+                <div class="video-overlay">
+                  <div class="play-button" aria-hidden="true">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div
+            class="swiper-button-next text-primary-red hover:text-red-700 transition"
+            aria-label="الشريحة التالية"
+          ></div>
+          <div
+            class="swiper-button-prev text-primary-red hover:text-red-700 transition"
+            aria-label="الشريحة السابقة"
+          ></div>
+
+          <div class="swiper-pagination mt-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="videoModal" role="dialog" aria-modal="true" aria-label="مشغل الفيديو" tabindex="-1">
+      <button
+        class="close-btn"
+        aria-label="إغلاق الفيديو"
+        onclick="closeVideoModal()"
+      >
+        &times;
+      </button>
+      <video id="modalVideo" controls playsinline></video>
+    </div>
+<section id="how" class="py-16 lg:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl lg:text-4xl font-extrabold text-primary-dark mb-2">كيف نشتغل ⚡؟</h2>
+      <div class="w-24 h-1 bg-primary-red mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 text-center">
+      <div class="p-6 bg-gray-50 rounded-xl shadow slide-right"><div class="h-12 w-12 mx-auto mb-3 rounded-full bg-red-100 text-primary-red flex items-center justify-center font-bold">1</div><h3 class="font-bold text-secondary-blue">نفهم البراند والجمهور</h3></div>
+      <div class="p-6 bg-gray-50 rounded-xl shadow slide-left"><div class="h-12 w-12 mx-auto mb-3 rounded-full bg-red-100 text-primary-red flex items-center justify-center font-bold">2</div><h3 class="font-bold text-secondary-blue">مقترحات وخطة</h3></div>
+      <div class="p-6 bg-gray-50 rounded-xl shadow slide-right"><div class="h-12 w-12 mx-auto mb-3 rounded-full bg-red-100 text-primary-red flex items-center justify-center font-bold">3</div><h3 class="font-bold text-secondary-blue">إنتاج المحتوى</h3></div>
+      <div class="p-6 bg-gray-50 rounded-xl shadow slide-left"><div class="h-12 w-12 mx-auto mb-3 rounded-full bg-red-100 text-primary-red flex items-center justify-center font-bold">4</div><h3 class="font-bold text-secondary-blue">جدولة ونشر</h3></div>
+      <div class="p-6 bg-gray-50 rounded-xl shadow slide-right"><div class="h-12 w-12 mx-auto mb-3 rounded-full bg-red-100 text-primary-red flex items-center justify-center font-bold">5</div><h3 class="font-bold text-secondary-blue">قياس وتقارير</h3></div>
+    </div>
+  </div>
+</section>
+    <section id="why-us" class="py-16 lg:py-20 bg-gray-100">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="text-center mb-10">
+          <h2
+            class="text-3xl lg:text-4xl font-extrabold text-primary-dark">ليه
+            تختار Digital Bomb ✅؟</h2>
+          <div class="w-24 h-1 bg-primary-red mx-auto mt-3"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div
+            class="bg-white p-6 rounded-xl shadow flex items-start gap-4"><i
+              class='bx bxs-user-check text-primary-red text-3xl'></i><div><h3
+                class="text-xl font-bold text-secondary-blue mb-1">الميد
+                والمايكرو</h3><p class="text-gray-600">الأقرب للجمهور بتكلفة
+                أذكى وتأثير أكبر.</p></div></div>
+          <div
+            class="bg-white p-6 rounded-xl shadow flex items-start gap-4"><i
+              class='bx bxs-dollar-circle text-primary-red text-3xl'></i><div><h3
+                class="text-xl font-bold text-secondary-blue mb-1">تكلفة
+                ذكية</h3><p class="text-gray-600">توزيع الميزانية على عدة
+                مؤثرين بدل واحد.</p></div></div>
+          <div
+            class="bg-white p-6 rounded-xl shadow flex items-start gap-4"><i
+              class='bx bxs-network-chart text-primary-red text-3xl'></i><div><h3
+                class="text-xl font-bold text-secondary-blue mb-1">انتشار
+                أوسع</h3><p class="text-gray-600">تنويع المنصات والفئات للوصول
+                الأوسع.</p></div></div>
+          <div
+            class="bg-white p-6 rounded-xl shadow flex items-start gap-4"><i
+              class='bx bxs-like text-primary-red text-3xl'></i><div><h3
+                class="text-xl font-bold text-secondary-blue mb-1">نتائج
+                ملموسة</h3><p class="text-gray-600">تركيز على المبيعات
+                والمؤشرات الفعلية.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-14 bg-white">
+      <div class="max-w-5xl mx-auto px-6">
+        <h2
+          class="text-2xl font-extrabold text-primary-dark text-center mb-8">أسئلة
+          شائعة</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          <details class="bg-gray-50 rounded-xl p-4 shadow"><summary
+              class="cursor-pointer font-bold text-secondary-blue">كم تستغرق
+              الحملة؟</summary><p class="mt-2 text-gray-600">عادة 2–6 أسابيع
+              حسب حجم الحملة وعدد المؤثرين.</p></details>
+          <details class="bg-gray-50 rounded-xl p-4 shadow"><summary
+              class="cursor-pointer font-bold text-secondary-blue">هل توفرون
+              تقارير أداء؟</summary><p class="mt-2 text-gray-600">نعم، تقارير
+              دورية مع مؤشرات رئيسية قابلة للتتبع.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="form" class="bg-primary-dark py-16 lg:py-20">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-2xl p-8 lg:p-12">
+          <h2
+            class="text-3xl font-extrabold text-center text-primary-dark mb-2">سجّل
+            الآن وابدأ حملتك 📝</h2>
+          <p class="text-center text-gray-600 mb-8">أكمل النموذج وسيتواصل معك
+            فريقنا خلال وقت قصير.</p>
+          <form action="" method="POST" novalidate class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="name"
+                  class="block mb-2 text-sm font-medium text-gray-900">الاسم
+                  الكريم</label>
+                <input name="name" id="name" type="text"
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                  placeholder="عبدالسلام مفرح" required />
+              </div>
+              <div>
+                <label for="phone"
+                  class="block mb-2 text-sm font-medium text-gray-900">رقم
+                  الجوال</label>
+                <input name="phone" id="phone" type="tel"
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                  placeholder="05xxxxxxxx" pattern="^05\d{8}$" inputmode="tel"
+                  dir="ltr" required />
+              </div>
+            </div>
+            <div>
+              <label for="email"
+                class="block mb-2 text-sm font-medium text-gray-900">إيميل
+                التواصل</label>
+              <input name="email" id="email" type="email"
+                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                placeholder="info@digitalbombsa.com" inputmode="email"
+                dir="ltr" required />
+            </div>
+            <div>
+              <label for="brand"
+                class="block mb-2 text-sm font-medium text-gray-900">اسم
+                البراند / الشركة</label>
+              <input name="brand" id="brand" type="text"
+                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                required />
+            </div>
+            <div>
+              <label for="product"
+                class="block mb-2 text-sm font-medium text-gray-900">المنتج</label>
+              <input name="product" id="product" type="text"
+                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5"
+                required />
+            </div>
+<div>
+            <label for="budget" class="block mb-3 text-sm font-medium text-gray-900">
+              الميزانية المناسبة لحملتك
+            </label>
+            <select id="budget" name="budget"
+              class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-red focus:border-primary-red block w-full p-2.5">
+              <option value="" disabled selected>اختر ميزانيتك</option>
+              <option value="10k-20k">10,000 – 20,000 SAR</option>
+              <option value="20k-50k">20,000 – 50,000 SAR</option>
+              <option value="50k-100k">50,000 – 100,000 SAR</option>
+              <option value="100k+">أكثر من 100,000 SAR</option>
+            </select>
+          </div>
+            <button type="submit"
+              class="w-full text-white bg-primary-red hover:bg-red-700 focus:ring-4 focus:outline-none focus:ring-red-300 font-bold rounded-lg text-lg px-5 py-3">أرسل
+              الطلب</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-primary-dark text-white">
+      <div
+        class="max-w-7xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-300">© 2025 Digital Bomb. جميع الحقوق
+          محفوظة.</p>
+        <div class="flex items-center gap-6">
+          <a href="https://instagram.com/Digitalbombsa" target="_blank"
+            class="text-gray-300 hover:text-white" aria-label="Instagram"><i
+              class='bx bxl-instagram text-2xl'></i></a>
+          <a href="https://www.tiktok.com/@Digitalbombsa" target="_blank"
+            class="text-gray-300 hover:text-white" aria-label="TikTok"><i
+              class='bx bxl-tiktok text-2xl'></i></a>
+          <a href="https://snapchat.com/add/Digitalbombsa" target="_blank"
+            class="text-gray-300 hover:text-white" aria-label="Snapchat"><i
+              class='bx bxl-snapchat text-2xl'></i></a>
+
+              <a href="https://wa.me/966502574570" target="_blank"
+              class="text-gray-300 hover:text-white" aria-label="Snapchat"><i
+                class='bx bxl-whatsapp text-2xl'></i></a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+      const swiper = new Swiper('.portfolio-slider', {
+        slidesPerView: 1,
+        spaceBetween: 15,
+        loop: true,
+        centeredSlides: true,
+        autoplay: {
+          delay: 4000,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        breakpoints: {
+          640: { slidesPerView: 1.2 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 },
+        },
+      });
+
+      // Video modal logic
+      const modal = document.getElementById('videoModal');
+      const modalVideo = document.getElementById('modalVideo');
+
+      function openVideoModal(src) {
+        modalVideo.src = src;
+        modalVideo.play();
+        modal.classList.add('active');
+        modal.focus();
+      }
+
+      function closeVideoModal() {
+        modalVideo.pause();
+        modalVideo.currentTime = 0;
+        modalVideo.src = '';
+        modal.classList.remove('active');
+      }
+
+      // Close modal on outside click or ESC key
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeVideoModal();
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+          closeVideoModal();
+        }
+      });
+    </script>
+  </body>
+</html>
